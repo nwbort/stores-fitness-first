@@ -1,5 +1,5 @@
 {
-  "searchTime": "2026-12-16T17:19:50.5984218+00:00",
+  "searchTime": "2026-12-17T13:16:46.1196324+00:00",
   "hasResult": true,
   "count": 45,
   "clubs": [
@@ -135,7 +135,17 @@
       "isPreSales": false,
       "isOnEcomm": true,
       "isPTPacksOnSale": true,
-      "clubPhotos": [],
+      "clubPhotos": [
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/7IVFcCjvK3bMlY9P63YB8b/5c1921fe5b83d9b95238aef7064c2bd6/Fitness-First-Balaclava-Platinum-Revive-Recovery-Video-Thumbnail-1800x580.jpg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/16mtBfEUzmj1qdw8Sha9NC/fd25581842b93873f3f1b6d368e70259/Fitness-First-Balaclava-Platinum-Video-Thumbnail-1800x580.jpg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/C0HDy3gVCy5fretqVria9/f904154fd8bcb0abeb06a5ccc7442b3d/Fitness-First-Balaclava-Platinum-Gym-Melbourne-Gym-Floor1.jpg"
+        }
+      ],
       "clubVideos": []
     },
     {
@@ -2140,18 +2150,24 @@
         "country": "Australia"
       },
       "facilities": [
+        "Cardio Equipment",
         "Free Weights",
         "Gym Floor",
+        "Hot Yoga",
         "Loaded Weights",
         "Reform Pilates",
         "Free Wifi",
         "Sauna",
         "Group Exercises",
         "Personal Training",
+        "Strength Equipment",
+        "Black Label",
         "Monsoon Shower",
+        "Pilates",
         "Steam Room",
         "Yoga",
-        "Ski Erg"
+        "Ski Erg",
+        "Ceremony"
       ],
       "is24Hours": false,
       "isDigitalAccess": true,
@@ -2401,7 +2417,11 @@
       "isPreSales": false,
       "isOnEcomm": true,
       "isPTPacksOnSale": true,
-      "clubPhotos": [],
+      "clubPhotos": [
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/4keOZwfBcmLE8YDcOL2B5t/c404670648042ee64c6a247a74a4f22e/HD-240224_FitnessFirst_Shot_16_4485_BodyPump.jpg"
+        }
+      ],
       "clubVideos": []
     },
     {
@@ -2531,7 +2551,17 @@
       "isPreSales": false,
       "isOnEcomm": true,
       "isPTPacksOnSale": true,
-      "clubPhotos": [],
+      "clubPhotos": [
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/6XJROtFRiVAt7ktNyuV5mw/5b142e977ea4530a52a7d91d3bb43f06/IMG_4416_2.jpg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/41SAv1YFRdw27DAKz9SOsE/40cf8853bb5c409807daa9c0b5cd9da3/thumbnail_IMG_4455_2.jpg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/2bChJKOW0LUhYnSSWkHtUt/21a53cbc9afa667dda5438aeaa401179/thumbnail_IMG_4437_2.jpg"
+        }
+      ],
       "clubVideos": []
     },
     {
@@ -3112,7 +3142,17 @@
       "isPreSales": false,
       "isOnEcomm": true,
       "isPTPacksOnSale": true,
-      "clubPhotos": [],
+      "clubPhotos": [
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/5oSAN708urnpVi4u8yrFIO/5d72a2b499d7c0a0375360489ca0dd40/Kings_Cross_-_1800x580_Kings_Cross_-_1800x580-1.jpeg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/O35GWZRi6WI6PSdxx1btl/ae38e02d001ab299678d7ea8ec28b31d/Kings_Cross_-_1800x580_Kings_Cross_-_1800x580-6.jpeg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/2GWunPpxyhQJf864AMXEHk/63367704c283c107f30c237400dc84a5/Kings_Cross_-_1800x580_Kings_Cross_-_1800x580-5.jpeg"
+        }
+      ],
       "clubVideos": []
     },
     {
@@ -3521,7 +3561,11 @@
       "isPreSales": false,
       "isOnEcomm": true,
       "isPTPacksOnSale": true,
-      "clubPhotos": [],
+      "clubPhotos": [
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/4keOZwfBcmLE8YDcOL2B5t/c404670648042ee64c6a247a74a4f22e/HD-240224_FitnessFirst_Shot_16_4485_BodyPump.jpg"
+        }
+      ],
       "clubVideos": []
     },
     {
@@ -4776,7 +4820,17 @@
       "isPreSales": false,
       "isOnEcomm": true,
       "isPTPacksOnSale": true,
-      "clubPhotos": [],
+      "clubPhotos": [
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/24o4vraQanKGjtUTqkX9lc/ac021f7c2050c6132422c8b8ca2b0dc4/000-14.jpg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/4hLnWUpSDOHaWZbshv7KQr/8d9af0ed542d48bc33c5091029739955/000-10.jpg"
+        },
+        {
+          "photoUrl": "https://images.ctfassets.net/29v1tt20s4yg/62VYNvHyfeL8VjPw3QPKfj/9676bed98eb739356195a1ce013d2383/000-6.jpg"
+        }
+      ],
       "clubVideos": []
     },
     {
